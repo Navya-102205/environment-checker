@@ -1,0 +1,8 @@
+Environment Check:
+PATH: OK
+USERNAME: OK
+
+File Check:
+data.txt: FOUND
+main.py: NOT FOUND
+config.json: FOUND

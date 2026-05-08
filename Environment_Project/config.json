@@ -1,0 +1,4 @@
+{
+  "env_variables": ["PATH", "USERNAME"],
+  "files": ["data.txt", "main.py", "config.json"]
+}
